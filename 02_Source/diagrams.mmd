@@ -1,0 +1,25 @@
+flowchart TD
+  A[Visitor opens portfolio] --> B[Home / introduction]
+  B --> C[Choose language: KK / RU / EN]
+  C --> D[About and education]
+  D --> E[Projects and interests]
+  E --> F[Contact and privacy note]
+
+classDiagram
+  class PortfolioPage {
+    +header
+    +languageSelector
+    +mainSections
+    +footer
+  }
+  class TranslationDictionary {
+    +English
+    +Kazakh
+    +Russian
+  }
+  class LanguageController {
+    +setLanguage(code)
+    +savePreference()
+  }
+  PortfolioPage --> LanguageController
+  LanguageController --> TranslationDictionary
