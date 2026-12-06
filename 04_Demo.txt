@@ -1,0 +1,18 @@
+TSIS #01 — DEMO INFORMATION
+Student: Anuar Salauatov
+Programme: Information Systems, KBTU
+
+Public HTTPS URL: TO BE ADDED AFTER DEPLOYMENT
+Hosting: InfinityFree (free hosting/subdomain)
+Final commit ID: TO BE ADDED IF A GIT REPOSITORY IS USED
+Launch date: TO BE ADDED AFTER DEPLOYMENT
+
+Test credentials: Not applicable (the website has no login system).
+
+Known limitations:
+- Static website; no content management system or backend.
+- Public email address is a placeholder until replaced or removed.
+- Deployment and browser tests must be completed and evidenced.
+- Translation wording should receive a final student review.
+
+Do not include passwords for personal, hosting, email or private repository accounts.
